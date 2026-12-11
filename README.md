@@ -8,7 +8,7 @@ Fall 2026
 | Name | Student ID | Role |
 |---|---|---|
 | Aghaverdi Guluzada | 20592 | Data structures and testing |
-| Ysuif Bashirov | 20269 | Routing and dispatch integration |
+| Yusif Bashirov | 20269 | Routing and dispatch integration |
 
 ## Language and Environment
 
